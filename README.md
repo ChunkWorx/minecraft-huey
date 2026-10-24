@@ -80,4 +80,4 @@ aboard and sets it down whole.
 
 ## License
 
-AGPL-3.0-or-later. Copyright Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright Chunkworks.

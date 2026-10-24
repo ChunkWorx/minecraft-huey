@@ -8,7 +8,7 @@ Run from the repository root:
 
 Everything it writes is committed; this script is the source of truth for those files. The shape is
 measured from public-domain references (devtools/art/reference/SOURCES.md); the model is original
-work. Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+work. Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -241,7 +241,7 @@ def windshield(h: Huey) -> None:
     pixel high, each as wide as the cabin is at its height (full width below the roof's round edge,
     following it above); the corner windows run back from the slant in bands a pixel high; the round
     edge's front is cut to the slant in slices. A pane cut square against a slant left a triangle of
-    nothing at every band (Rusty saw them as gaps between the panes); a pixel's step is too small to
+    nothing at every band (a player saw them as gaps between the panes); a pixel's step is too small to
     see, and the pillar along the corner covers what is left of it.
     """
     low, high = WINDSHIELD
@@ -344,7 +344,7 @@ def cowling(h: Huey) -> None:
 
 
 BOOM = (6.76, 11.30)
-# The baggage store in the boom's forward end, a double chest's room (Rusty, 2026-10-07, D-0002): a
+# The baggage store in the boom's forward end, a double chest's room (2026-10-07, D-0002): a
 # hatch on each side, where the skin is flat (the slid cargo doors cover the fuselage ahead of it),
 # and the chest out of sight inside the boom.
 HATCH_S, HATCH_Y = (6.88, 7.58), (1.06, 1.66)
@@ -660,7 +660,7 @@ def unlock(recipe: str, tag: str) -> dict:
 
 
 SOUNDS_JSON = {
-    # Heard 200 blocks off, fading evenly to nothing there (Rusty, 2026-10-22, on a friend's ask); the
+    # Heard 200 blocks off, fading evenly to nothing there (2026-10-22, on a friend's ask); the
     # loop's own level is set by the profile's sounds.volume.
     "rotor": {"sounds": [{"name": "huey:rotor", "attenuation_distance": 200}]},
 }

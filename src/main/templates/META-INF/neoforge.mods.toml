@@ -8,7 +8,7 @@ issueTrackerURL="https://github.com/the-rusty-shackleford/minecraft-huey/issues"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="Rusty Shackleford, nfx"
+authors="Chunkworks"
 description='''
 The Huey: a life-size Bell UH-1H for Rotorcraft. A pilot, a copilot and six
 aboard in an open cabin; skids; a hook under the belly for a sling load; a
