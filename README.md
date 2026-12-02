@@ -62,7 +62,7 @@ loop is cut from a CC0 recording of a UH-1 (`devtools/art/sounds/SOURCES.md`); i
 0.62 spooling up to 1.04 at full speed, a rotor's, not a car's, and it carries 200 blocks, fading
 evenly to nothing there (D-0003).
 
-The shared tools it uses live beside the repo in `minecraft mods/tools/`: `bbgen` (the Blockbench
+The shared tools it uses live beside the repo in `chunkworx/tools/`: `bbgen` (the Blockbench
 writer and an offline renderer for judging the model) and `sound` (the loop cutter).
 
 ## Verifying it

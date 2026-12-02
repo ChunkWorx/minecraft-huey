@@ -19,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT.parent / "tools/bbgen"))
-import bbgen  # noqa: E402  (the shared Blockbench writer: minecraft mods/tools/bbgen)
+import bbgen  # noqa: E402  (the shared Blockbench writer: chunkworx/tools/bbgen)
 import metric  # noqa: E402  (building it in metres, the shared way)
 
 ASSETS = ROOT / "src/main/resources/assets/huey"
@@ -699,7 +699,7 @@ SOUND_SRC = ROOT / "devtools/art/sounds/src"
 def sounds() -> None:
     """The rotor's loop: see devtools/art/sounds/SOURCES.md. Needs ffmpeg and numpy (`--with numpy`)."""
     sys.path.insert(0, str(ROOT.parent / "tools/sound"))
-    import cutlib  # noqa: E402  (the shared cutter: minecraft mods/tools/sound)
+    import cutlib  # noqa: E402  (the shared cutter: chunkworx/tools/sound)
     start, length, fade = 72.812, 2.808, 0.20
     cutlib.write_ogg(ASSETS / "sounds/rotor.ogg",
                      cutlib.loop(SOUND_SRC / "156906-uh-1-helicopter.ogg", start, start + length + fade, fade, 0.8))
